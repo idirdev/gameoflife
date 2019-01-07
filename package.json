@@ -1,0 +1,32 @@
+{
+  "name": "gameoflife",
+  "version": "1.0.0",
+  "description": "Conway's Game of Life simulator with terminal and web output",
+  "main": "dist/index.js",
+  "bin": {
+    "gameoflife": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "game-of-life",
+    "conway",
+    "cellular-automata",
+    "simulation",
+    "typescript",
+    "terminal"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.1.0",
+    "@types/node": "^14.14.0"
+  }
+}
