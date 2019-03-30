@@ -1,5 +1,7 @@
 # gameoflife
 
+> Lab project — interactive simulation built for fun and systems thinking practice.
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-4.1-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Node](https://img.shields.io/badge/Node-%3E%3D14-brightgreen)
