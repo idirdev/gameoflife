@@ -166,3 +166,29 @@ The simulator is built around three core classes:
 ## License
 
 MIT
+
+---
+
+## Français
+
+**gameoflife** est un simulateur du Jeu de la Vie de Conway écrit en TypeScript avec un rendu coloré dans le terminal. Il propose une bibliothèque de 11 motifs classiques (planeurs, oscillateurs, fusils, méthusélahs), un moteur d'analyse de population, une détection automatique des états stables et des oscillateurs, ainsi que des statistiques en direct par génération.
+
+### Installation
+
+```bash
+npm install
+npm run build
+```
+
+### Utilisation
+
+```bash
+# Démarrage aléatoire
+node dist/index.js
+
+# Charger un motif spécifique
+node dist/index.js --pattern glider --width 60 --height 30
+
+# Lister tous les motifs disponibles
+node dist/index.js --list
+```
